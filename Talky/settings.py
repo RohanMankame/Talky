@@ -47,7 +47,7 @@ ASGI_APPLICATION = 'Talky.asgi.application'
 
 CHANNEL_LAYERS = {
     "default": {
-        "BACKEND":"channels.layers.InMemoryChanelLayer",
+        "BACKEND": "channels.layers.InMemoryChannelLayer", 
     },
 }
 
